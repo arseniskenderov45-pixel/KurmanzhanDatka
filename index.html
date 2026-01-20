@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Курманжан Датка | Алайская Царица</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* --- СТИЛИ --- */
+      :root {
+        --primary-color: #721c24;
+        --accent-color: #d4af37;
+        --text-dark: #2d2d2d;
+        --text-light: #f8f9fa;
+        --bg-light: #fdfbf7;
+        --bg-alt: #f0ebe3;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        line-height: 1.7;
+        color: var(--text-dark);
+        background-color: var(--bg-light);
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Playfair Display", serif;
+        color: var(--primary-color);
+      }
+      a {
+        text-decoration: none;
+        transition: 0.3s;
+      }
+      img {
+        width: 100%;
+        display: block;
+      }
+
+      /* --- Навигация --- */
+      header {
+        background: linear-gradient(to right, #5a1219, #721c24);
+        padding: 1rem 5%;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        border-bottom: 2px solid var(--accent-color);
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: var(--accent-color);
+        letter-spacing: 1px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 25px;
+      }
+      .nav-links a {
+        color: var(--text-light);
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 500;
+      }
+      .nav-links a:hover {
+        color: var(--accent-color);
+      }
+
+      /* --- Секции --- */
+      .section {
+        padding: 100px 10%;
+      }
+      .section-bg-alt {
+        background-color: var(--bg-alt);
+      }
+      .section-header {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+
+      h2.section-title {
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+        position: relative;
+        display: inline-block;
+      }
+      h2.section-title::after {
+        content: "❖";
+        display: block;
+        font-size: 1.2rem;
+        color: var(--accent-color);
+        margin-top: 5px;
+        text-align: center;
+      }
+
+      /* --- Hero --- */
+      .hero {
+        height: 100vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.3), rgba(60, 20, 20, 0.6)),
+          url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/5f/54/b6/viehtreiten-bei-ak-bosogo.jpg?w=1400&h=-1&s=1");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        padding: 0 20px;
+      }
+
+      .hero-content {
+        border: 2px solid rgba(212, 175, 55, 0.6);
+        padding: 40px;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(3px);
+        max-width: 800px;
+      }
+
+      .hero h1 {
+        font-size: 4rem;
+        color: var(--accent-color);
+        margin-bottom: 15px;
+        line-height: 1.1;
+      }
+
+      .hero h2 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.4rem;
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 30px;
+      }
+
+      .btn {
+        padding: 12px 30px;
+        background-color: var(--accent-color);
+        color: #333;
+        font-weight: 600;
+        text-transform: uppercase;
+        border-radius: 2px;
+        display: inline-block;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background-color: #fff;
+      }
+
+      /* --- О ней --- */
+      .about {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .about-text {
+        flex: 1;
+      }
+      .about-img-wrapper {
+        flex: 1;
+        position: relative;
+      }
+      .about-img-wrapper img {
+        border-radius: 4px;
+        box-shadow: 10px 10px 0 var(--accent-color);
+      }
+
+      /* --- Цитата и Видео --- */
+      .quote-video-section {
+        background:
+          linear-gradient(rgba(114, 28, 36, 0.9), rgba(114, 28, 36, 0.9)),
+          url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/5f/54/a6/viehtreiten-bei-ak-bosogo.jpg?w=1400&h=-1&s=1");
+        background-size: cover;
+        background-attachment: fixed;
+        color: white;
+        padding: 80px 10%;
+        text-align: center;
+      }
+      .quote-text {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        font-style: italic;
+        margin-bottom: 20px;
+      }
+
+      .video-wrapper {
+        max-width: 900px;
+        margin: 40px auto 0;
+        border: 4px solid var(--accent-color);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        background: #000;
+      }
+
+      .video-container {
+        position: relative;
+        padding-bottom: 56.25%;
+        height: 0;
+        overflow: hidden;
+      }
+      .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .video-fallback-btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 20px;
+        border: 1px solid white;
+        color: white;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        opacity: 0.8;
+      }
+      .video-fallback-btn:hover {
+        opacity: 1;
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      /* --- Галерея --- */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .gallery-item {
+        height: 250px;
+        overflow: hidden;
+        position: relative;
+        border-radius: 4px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        background: #f0f0f0;
+      }
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s;
+      }
+      .gallery-item:hover img {
+        transform: scale(1.1);
+      }
+
+      .contain-img img {
+        object-fit: contain !important;
+        background: #fff;
+      }
+
+      .gallery-caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        padding: 10px;
+        text-align: center;
+        opacity: 0;
+        transition: 0.3s;
+      }
+      .gallery-item:hover .gallery-caption {
+        opacity: 1;
+      }
+
+      /* --- Футер --- */
+      footer {
+        background: #222;
+        color: #888;
+        text-align: center;
+        padding: 40px;
+        border-top: 4px solid var(--accent-color);
+      }
+
+      /* --- Адаптивность --- */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.8rem;
+        }
+        .about {
+          flex-direction: column;
+        }
+        .nav-links {
+          display: none;
+        }
+        .section {
+          padding: 60px 5%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">K. DATKA</div>
+        <div class="nav-links">
+          <a href="#about">Биография</a>
+          <a href="#video">Фильм</a>
+          <a href="#gallery">Галерея</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Курманжан Датка</h1>
+        <h2>Алайская Царица • Легенда • Мать Нации</h2>
+        <a href="#video" class="btn">Смотреть фильм</a>
+      </div>
+    </section>
+
+    <section id="about" class="section section-bg-alt">
+      <div class="section-header">
+        <h2 class="section-title">Мать Нации</h2>
+      </div>
+      <div class="about">
+        <div class="about-img-wrapper">
+          <img
+            src="img/photo_2026-01-21_02-44-15.jpg"
+            alt="Портрет Курманжан Датки"
+          />
+        </div>
+        <div class="about-text">
+          <p style="font-size: 1.1rem; margin-bottom: 20px">
+            <strong>Курманжан Датка</strong> (1811–1907) — уникальная личность в
+            истории Востока. Предводительница алайских кыргызов, она стала
+            единственной женщиной, получившей титул Датки в Кокандском ханстве и
+            звание полковника Российской Императорской армии.
+          </p>
+          <p>
+            Её правление пришлось на сложнейшую эпоху «Большой игры». Благодаря
+            своей мудрости и дипломатии, она спасла свой народ от кровопролития,
+            приняв трудное решение о протекторате России.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="quote-video-section">
+      <p class="quote-text">
+        «Нет большего горя, чем потерять сына, но нет чести выше, чем сохранить
+        жизнь своему народу.»
+      </p>
+      <div
+        style="
+          width: 50px;
+          height: 3px;
+          background: var(--accent-color);
+          margin: 0 auto 30px;
+        "
+      ></div>
+
+      <h3>Фильм "Курманжан Датка"</h3>
+
+      <div class="video-wrapper">
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/MEkXZYYEvLI"
+            title="Курманжан Датка"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+            "
+            allowfullscreen
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <a
+        href="https://youtu.be/MEkXZYYEvLI"
+        target="_blank"
+        class="video-fallback-btn"
+      >
+        ▶ Если видео не открывается, нажмите здесь
+      </a>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Историческая Память</h2>
+        <p>Алай, Наследие и Образ</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/b5/de/90/sudlich-sary-tash-auf.jpg?w=1400&h=-1&s=1"
+            alt="Пейзаж Алая"
+          />
+          <div class="gallery-caption">Земля Алая</div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://foto.kg/uploads/posts/2012-11/1352963979_datka-6.jpg"
+            alt="На коне"
+          />
+          <div class="gallery-caption">Предводительница</div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://data.kaktus.media/image/big/2016-02-25_16-45-48_941753.jpg"
+            alt="Кыргызская юрта"
+          />
+          <div class="gallery-caption">Кочевой быт</div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://ru.kabar.kg/media/images/IMG_6539.max-2560x1440.format-webp.jpegquality-90.webp"
+            alt="Памятник"
+          />
+          <div class="gallery-caption">Память в камне</div>
+        </div>
+
+        <div class="gallery-item contain-img">
+          <img
+            src="https://static.hdrezka.ac/i/2023/6/5/ef93e8d295f2cvc92r27k.png"
+            alt="Кадр из фильма"
+          />
+          <div class="gallery-caption">Кинематограф</div>
+        </div>
+
+        <div class="gallery-item contain-img">
+          <img src="https://www.nbkr.kg/servlet/img?index=25246" alt="50 сом" />
+          <div class="gallery-caption">Национальная валюта</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2024 Памяти Курманжан Датки.</p>
+    </footer>
+  </body>
+</html>
